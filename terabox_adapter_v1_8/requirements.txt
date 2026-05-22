@@ -1,0 +1,4 @@
+requests
+flask
+sqlite-utils
+python-dotenv
